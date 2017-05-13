@@ -31,7 +31,10 @@ Pig Story Original
 ACCESS_NETWORK_STATE - Просмотр сетевых подключений — информация о сетевых соединениях.
 ACCESS_NETWORK_STATE разрешение используется для показа рекламы.
 Это разрешение используется в большинстве бесплатных приложений.
-
+WarPrice 
+WarPrice Lite 
+Pig Story Pig 
+Story Original
 
 
 READ_PHONE_STATE — Получение данных о статусе телефона.
