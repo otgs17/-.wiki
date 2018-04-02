@@ -22,25 +22,16 @@
 INTERNET - Неограниченный доступ к Интернету — использование интернета.
 INTERNET разрешение используется для показа рекламы.
 Это разрешение используется в большинстве бесплатных приложений.
-WarPrice
-WarPrice Lite
-Pig Story
-Pig Story Original
+Fortress TD
 
 
 ACCESS_NETWORK_STATE - Просмотр сетевых подключений — информация о сетевых соединениях.
 ACCESS_NETWORK_STATE разрешение используется для показа рекламы.
 Это разрешение используется в большинстве бесплатных приложений.
-WarPrice 
-WarPrice Lite 
-Pig Story Pig 
-Story Original
+Fortress TD
 
 
 READ_PHONE_STATE — Получение данных о статусе телефона.
 READ_PHONE_STATE разрешение используется для того, чтобы узнать о входящем звонке и отключить звуки приложения.
 Это разрешение используется в приложениях:
-WarPrice
-WarPrice Lite
-Pig Story
-Pig Story Original
+Fortress TD
