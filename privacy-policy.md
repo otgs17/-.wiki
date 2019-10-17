@@ -1,37 +1,19 @@
-Политика конфиденциальности.
+Privacy policy.
 
-Эта политика конфиденциальности описывает условия получения и использования информации мобильными приложениями от «otgs17». 
-Мы очень серьезно подходим к политике конфиденциальности.
+This privacy policy describes the conditions for receiving and using information from otgs17 mobile applications. We take privacy very seriously.
 
-Наши приложения: 
-- Не собирают никакой пользовательской информации. 
-- Не содержат встроенных покупок, кроме тех что указаны в Google Play или iTunes (AppStore).
+Our applications:
 
-Анонимная информация, которую мы получаем о Вас от сторонних сервисов, таких как Google Analytics, Google Play и других включает в себя: 
-информацию об установке (например, тип операционной системы и номер версии приложения) и
-информацию об устройстве (аппаратная модель и версия операционной системы).
+Do not collect any user information.
+Do not contain in-app purchases, except those specified in Google Play or iTunes (AppStore).
+The anonymous information that we receive about you from third-party services such as Google Analytics, Google Play and others includes: installation information (for example, type of operating system and version number of the application) and device information (hardware model and version of the operating system )
 
-Все данные, которые мы собираем используются только для внутреннего анализа и исследований в целях улучшения наших продуктов и создания еще более лучших для Вас. 
-Мы не несем ответственность за последствия использования наших приложений, возникновения сбоев в устройствах или их поломки. 
-Наша политика конфиденциальности может меняться время от времени. Мы будем размещать какие-либо изменения Политики конфиденциальности на этой странице. 
-Если у вас есть какие-то вопросы относительно нашей политики безопасности, пожалуйста пишите нам: otgs17@gmail.com
- 
+All data that we collect is used only for internal analysis and research in order to improve our products and create even better ones for you. We are not responsible for the consequences of using our applications, the occurrence of device failures or their breakdown. Our privacy policy may change from time to time. We will post any changes to the Privacy Policy on this page. If you have any questions regarding our security policy, please write to us: otgs17@gmail.com
 
-Разрешения, используемые в некоторых приложениях:
+Permissions used in some applications:
 
-INTERNET - Неограниченный доступ к Интернету — использование интернета.
-INTERNET разрешение используется для показа рекламы.
-Это разрешение используется в большинстве бесплатных приложений.
-Fortress TD / Fortress TD Era Monsters / Knight TD
+INTERNET - Unlimited access to the Internet - use of the Internet. INTERNET permission is used to display ads. This permission is used in most free applications. Fortress TD / Fortress TD Era Monsters / Knight TD
 
+ACCESS_NETWORK_STATE - View network connections - information about network connections. ACCESS_NETWORK_STATE permission is used to display ads. This permission is used in most free applications. Fortress TD / Fortress TD Era Monsters / Knight TD
 
-ACCESS_NETWORK_STATE - Просмотр сетевых подключений — информация о сетевых соединениях.
-ACCESS_NETWORK_STATE разрешение используется для показа рекламы.
-Это разрешение используется в большинстве бесплатных приложений.
-Fortress TD / Fortress TD Era Monsters / Knight TD
-
-
-READ_PHONE_STATE — Получение данных о статусе телефона.
-READ_PHONE_STATE разрешение используется для того, чтобы узнать о входящем звонке и отключить звуки приложения.
-Это разрешение используется в приложениях:
-Fortress TD / Fortress TD Era Monsters / Knight TD
+READ_PHONE_STATE - Receive phone status data. READ_PHONE_STATE permission is used to learn about an incoming call and mute application sounds. This permission is used in applications: Fortress TD / Fortress TD Era Monsters / Knight TD
