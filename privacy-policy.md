@@ -12,8 +12,8 @@ All data that we collect is used only for internal analysis and research in orde
 
 Permissions used in some applications:
 
-INTERNET - Unlimited access to the Internet - use of the Internet. INTERNET permission is used to display ads. This permission is used in most free applications. Fortress TD / Fortress TD Era Monsters / Knight TD / Fortress TD2
+INTERNET - Unlimited access to the Internet - use of the Internet. INTERNET permission is used to display ads. This permission is used in most free applications. Fortress TD / Fortress TD Era Monsters / Knight TD / Fortress TD2 / Fortress TD2 Era Monsters
 
-ACCESS_NETWORK_STATE - View network connections - information about network connections. ACCESS_NETWORK_STATE permission is used to display ads. This permission is used in most free applications. Fortress TD / Fortress TD Era Monsters / Knight TD / Fortress TD2
+ACCESS_NETWORK_STATE - View network connections - information about network connections. ACCESS_NETWORK_STATE permission is used to display ads. This permission is used in most free applications. Fortress TD / Fortress TD Era Monsters / Knight TD / Fortress TD2 / Fortress TD2 Era Monsters
 
-READ_PHONE_STATE - Receive phone status data. READ_PHONE_STATE permission is used to learn about an incoming call and mute application sounds. This permission is used in applications: Fortress TD / Fortress TD Era Monsters / Knight TD / Fortress TD2
+READ_PHONE_STATE - Receive phone status data. READ_PHONE_STATE permission is used to learn about an incoming call and mute application sounds. This permission is used in applications: Fortress TD / Fortress TD Era Monsters / Knight TD / Fortress TD2 / Fortress TD2 Era Monsters
